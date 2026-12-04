@@ -68,3 +68,6 @@ bidease.com, P29k1jy31F0H, RESELLER
 
 # Publisher business domain matches the verified official sellers.json records.
 ownerdomain=boopfun.com
+
+# Letter Cove: AdMob account authorization, 2026-12-04.
+google.com, pub-3039339250477819, DIRECT, f08c47fec0942fa0
